@@ -1,0 +1,177 @@
+[
+  {
+    "id": "bitcoin",
+    "symbol": "BTC",
+    "name": "Bitcoin",
+    "logo": "https://assets.coingecko.com/coins/images/1/large/bitcoin.png?1547033579",
+    "market_rank": 1
+  },
+  {
+    "id": "ethereum",
+    "symbol": "ETH",
+    "name": "Ethereum",
+    "logo": "https://assets.coingecko.com/coins/images/279/large/ethereum.png?1595348880",
+    "market_rank": 2
+  },
+  {
+    "id": "binancecoin",
+    "symbol": "BNB",
+    "name": "BNB",
+    "logo": "https://assets.coingecko.com/coins/images/825/large/binance-coin-logo.png?1547034615",
+    "market_rank": 3
+  },
+  {
+    "id": "solana",
+    "symbol": "SOL",
+    "name": "Solana",
+    "logo": "https://assets.coingecko.com/coins/images/4128/large/solana.png?1640133422",
+    "market_rank": 4
+  },
+  {
+    "id": "cardano",
+    "symbol": "ADA",
+    "name": "Cardano",
+    "logo": "https://assets.coingecko.com/coins/images/975/large/cardano.png?1547034860",
+    "market_rank": 5
+  },
+  {
+    "id": "ripple",
+    "symbol": "XRP",
+    "name": "XRP",
+    "logo": "https://assets.coingecko.com/coins/images/44/large/xrp-symbol-white-128.png?1605778731",
+    "market_rank": 6
+  },
+  {
+    "id": "polkadot",
+    "symbol": "DOT",
+    "name": "Polkadot",
+    "logo": "https://assets.coingecko.com/coins/images/12171/large/polkadot.png?1639712644",
+    "market_rank": 7
+  },
+  {
+    "id": "dogecoin",
+    "symbol": "DOGE",
+    "name": "Dogecoin",
+    "logo": "https://assets.coingecko.com/coins/images/5/large/dogecoin.png?1547034613",
+    "market_rank": 8
+  },
+  {
+    "id": "polygon",
+    "symbol": "MATIC",
+    "name": "Polygon",
+    "logo": "https://assets.coingecko.com/coins/images/4713/large/matic-token-square.png?1624446912",
+    "market_rank": 9
+  },
+  {
+    "id": "avalanche-2",
+    "symbol": "AVAX",
+    "name": "Avalanche",
+    "logo": "https://assets.coingecko.com/coins/images/9072/large/avalanche-9.png?1566300617",
+    "market_rank": 10
+  },
+  {
+    "id": "chainlink",
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "logo": "https://assets.coingecko.com/coins/images/877/large/chainlink-new-logo.png?1547034700",
+    "market_rank": 11
+  },
+  {
+    "id": "uniswap",
+    "symbol": "UNI",
+    "name": "Uniswap",
+    "logo": "https://assets.coingecko.com/coins/images/12504/large/uniswap-uni.png?1600306604",
+    "market_rank": 12
+  },
+  {
+    "id": "litecoin",
+    "symbol": "LTC",
+    "name": "Litecoin",
+    "logo": "https://assets.coingecko.com/coins/images/2/large/litecoin.png?1547033580",
+    "market_rank": 13
+  },
+  {
+    "id": "bitcoin-cash",
+    "symbol": "BCH",
+    "name": "Bitcoin Cash",
+    "logo": "https://assets.coingecko.com/coins/images/780/large/bitcoin-cash-circle.png?1594689009",
+    "market_rank": 14
+  },
+  {
+    "id": "stellar",
+    "symbol": "XLM",
+    "name": "Stellar",
+    "logo": "https://assets.coingecko.com/coins/images/100/large/stellar.png?1547034615",
+    "market_rank": 15
+  },
+  {
+    "id": "cosmos",
+    "symbol": "ATOM",
+    "name": "Cosmos",
+    "logo": "https://assets.coingecko.com/coins/images/1481/large/cosmos_2.png?1555648532",
+    "market_rank": 16
+  },
+  {
+    "id": "monero",
+    "symbol": "XMR",
+    "name": "Monero",
+    "logo": "https://assets.coingecko.com/coins/images/69/large/monero_circle.png?1547034671",
+    "market_rank": 17
+  },
+  {
+    "id": "tron",
+    "symbol": "TRX",
+    "name": "TRON",
+    "logo": "https://assets.coingecko.com/coins/images/1094/large/tron-logo.png?1547034880",
+    "market_rank": 18
+  },
+  {
+    "id": "zcash",
+    "symbol": "ZEC",
+    "name": "Zcash",
+    "logo": "https://assets.coingecko.com/coins/images/486/large/zcash.png?1547034615",
+    "market_rank": 19
+  },
+  {
+    "id": "wrapped-bitcoin",
+    "symbol": "WBTC",
+    "name": "Wrapped Bitcoin",
+    "logo": "https://assets.coingecko.com/coins/images/7598/large/wrapped_bitcoin_wbtc.png?1548822744",
+    "market_rank": 20
+  },
+  {
+    "id": "ethereum-classic",
+    "symbol": "ETC",
+    "name": "Ethereum Classic",
+    "logo": "https://assets.coingecko.com/coins/images/453/large/ethereum-classic.png?1547034896",
+    "market_rank": 21
+  },
+  {
+    "id": "arbitrum",
+    "symbol": "ARB",
+    "name": "Arbitrum",
+    "logo": "https://assets.coingecko.com/coins/images/16547/large/arbitrum.png?1642731117",
+    "market_rank": 22
+  },
+  {
+    "id": "optimism",
+    "symbol": "OP",
+    "name": "Optimism",
+    "logo": "https://assets.coingecko.com/coins/images/25244/large/Optimism.png?1660904599",
+    "market_rank": 23
+  },
+  {
+    "id": "near",
+    "symbol": "NEAR",
+    "name": "NEAR Protocol",
+    "logo": "https://assets.coingecko.com/coins/images/10365/large/near_icon.png?1601357818",
+    "market_rank": 24
+  },
+  {
+    "id": "aptos",
+    "symbol": "APT",
+    "name": "Aptos",
+    "logo": "https://assets.coingecko.com/coins/images/26455/large/aptos_round.png?1666766621",
+    "market_rank": 25
+  }
+]
